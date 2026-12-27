@@ -1,0 +1,17 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+*.log
+npm-debug.log*
+
+# TS build info
+*.tsbuildinfo
+
+# local env (never commit real keys)
+.env
+.env.*
+!.env.example

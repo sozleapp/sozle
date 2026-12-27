@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="az">
+  <head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-6WF9NBB7DT"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    
+      gtag('config', 'G-6WF9NBB7DT');
+    </script>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5081541784220409"
+     crossorigin="anonymous"></script>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#eef8f6" />
+    <script>
+      /* Paint the requested light default before CSS/React load, while keeping
+         an explicit post-migration dark choice flash-free on return visits. */
+      try {
+        const saved = JSON.parse(localStorage.getItem('sozle:v1:settings') || 'null')
+        const theme = saved?.defaultsVersion >= 3 && saved?.theme === 'dark' ? 'dark' : 'light'
+        document.documentElement.dataset.theme = theme
+        document.documentElement.style.colorScheme = theme
+      } catch {
+        document.documentElement.dataset.theme = 'light'
+        document.documentElement.style.colorScheme = 'light'
+      }
+    </script>
+    <meta name="description" content="Sözlə is a free daily word-guessing puzzle in Azerbaijani (a Wordle-style game). Guess the hidden word in six tries, play a fresh daily puzzle, unlimited rounds, timed Blitz mode and score-based leaderboards. · Sözlə — Azərbaycan dilində söz tapmaca oyunu. Hər gün yeni tapmaca, limitsiz rejim, Blitz və xal sistemi." />
+    <meta name="keywords" content="Sözlə, Azerbaijani word game, Wordle in Azerbaijani, word puzzle, daily puzzle, azərbaycan söz oyunu, wordle azərbaycanca, söz tapmaca" />
+    <meta name="author" content="Sözlə" />
+    <link rel="canonical" href="https://sozle.vercel.app/" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Sözlə" />
+    <title>Sözlə — Azerbaijani Word Game (Wordle in Azerbaijani)</title>
+
+    <!-- Open Graph / social -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Sözlə" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="az_AZ" />
+    <meta property="og:title" content="Sözlə — Azerbaijani Word Game" />
+    <meta property="og:description" content="A free daily word-guessing puzzle in Azerbaijani. Daily puzzle, unlimited rounds, Blitz mode and leaderboards. · Azərbaycan dilində gündəlik söz-tapmaca oyunu." />
+    <meta property="og:url" content="https://sozle.vercel.app/" />
+    <meta property="og:image" content="https://sozle.vercel.app/og.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Sözlə — Azerbaijani Word Game" />
+    <meta name="twitter:description" content="A free daily word-guessing puzzle in Azerbaijani. · Azərbaycan dilində gündəlik söz-tapmaca oyunu." />
+    <meta name="twitter:image" content="https://sozle.vercel.app/og.svg" />
+
+    <!-- Structured data for search engines -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoGame",
+        "name": "Sözlə",
+        "alternateName": "Sözlə — Azərbaycan söz oyunu",
+        "url": "https://sozle.vercel.app/",
+        "inLanguage": ["en", "az"],
+        "genre": ["Word game", "Puzzle"],
+        "applicationCategory": "Game",
+        "operatingSystem": "Web browser",
+        "description": "A free daily word-guessing puzzle in Azerbaijani, playable with an English or Azerbaijani interface. · Azərbaycan dilində gündəlik söz-tapmaca oyunu.",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "AZN" }
+      }
+    </script>
+    <style>
+      /* Instant-paint splash: shows the moment HTML+CSS arrive (long before the
+         JS bundle runs) and is replaced when React mounts into #root. */
+      #splash {
+        position: fixed;
+        inset: 0;
+        display: grid;
+        place-items: center;
+        background: linear-gradient(180deg, #eef8f6, #e5f0f2);
+      }
+      #splash .s-row {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        font-family: system-ui, -apple-system, sans-serif;
+        animation: s-in 0.5s ease-out;
+      }
+      #splash .s-mark {
+        width: 46px;
+        height: 46px;
+        border-radius: 13px;
+        background: linear-gradient(145deg, #34d399, #10b981);
+        display: grid;
+        place-items: center;
+        position: relative;
+        overflow: hidden;
+        box-shadow: 0 18px 38px -18px rgba(35, 201, 149, 0.75), inset 0 1px rgba(255,255,255,.35);
+      }
+      #splash .s-mark::before {
+        content: "";
+        width: 21px;
+        height: 21px;
+        border: 5px solid #04231a;
+        border-left-color: transparent;
+        border-radius: 50%;
+        transform: rotate(32deg);
+      }
+      #splash .s-mark::after {
+        content: "";
+        position: absolute;
+        width: 6px;
+        height: 6px;
+        right: 6px;
+        bottom: 6px;
+        border-radius: 50%;
+        background: #dffcf2;
+      }
+      #splash .s-name {
+        font-size: 30px;
+        font-weight: 800;
+        color: #1e293b;
+        letter-spacing: 0.3px;
+      }
+      :root[data-theme='dark'] {
+        color-scheme: dark;
+      }
+      :root[data-theme='dark'] #splash {
+        background: linear-gradient(180deg, #0b1220, #0f172a);
+      }
+      :root[data-theme='dark'] #splash .s-name {
+        color: #e2e8f0;
+      }
+      @media (prefers-color-scheme: light) {
+        #splash {
+          background: linear-gradient(180deg, #eef8f6, #e5f0f2);
+        }
+        #splash .s-name {
+          color: #1e293b;
+        }
+        :root[data-theme='dark'] #splash {
+          background: linear-gradient(180deg, #0b1220, #0f172a);
+        }
+        :root[data-theme='dark'] #splash .s-name {
+          color: #e2e8f0;
+        }
+      }
+      @keyframes s-in {
+        from {
+          opacity: 0;
+          transform: scale(0.92);
+        }
+        to {
+          opacity: 1;
+          transform: scale(1);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div id="splash" aria-hidden="true">
+        <div class="s-row">
+          <div class="s-mark"></div>
+          <div class="s-name">Sözlə</div>
+        </div>
+      </div>
+    </div>
+    <noscript>
+      <div style="max-width:640px;margin:0 auto;padding:24px;font-family:system-ui,sans-serif;line-height:1.6">
+        <h1>Sözlə — Azerbaijani Word Game</h1>
+        <p>
+          Sözlə is a free daily word-guessing puzzle in Azerbaijani, in the style of
+          Wordle. Guess the hidden word in six tries — after each guess the tiles show
+          which letters are correct, misplaced or absent. Play a new Daily puzzle every
+          day, unlimited practice rounds, a timed Blitz mode, and compete on anonymous
+          leaderboards. The interface is available in both English and Azerbaijani.
+          Please enable JavaScript to play.
+        </p>
+        <h2>Azərbaycan dilində</h2>
+        <p>
+          Sözlə — Azərbaycan dilində pulsuz gündəlik söz-tapmaca oyunudur. Gizli sözü
+          altı cəhdə tapın. Hər gün yeni Gündəlik tapmaca, Limitsiz rejim, Blitz və
+          reytinq sistemi. Oynamaq üçün JavaScript-i aktiv edin.
+        </p>
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

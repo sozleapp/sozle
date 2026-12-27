@@ -1,0 +1,23 @@
+{
+  "name": "Sözlə — Azərbaycan söz oyunu",
+  "short_name": "Sözlə",
+  "description": "Azərbaycan dilində gündəlik söz-tapmaca oyunu.",
+  "start_url": "/",
+  "id": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#eef8f6",
+  "theme_color": "#eef8f6",
+  "lang": "az",
+  "categories": ["games", "education", "word"],
+  "prefer_related_applications": false,
+  "shortcuts": [
+    { "name": "Gündəlik oyun", "short_name": "Gündəlik", "url": "/?mode=daily", "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }] },
+    { "name": "Blitz", "short_name": "Blitz", "url": "/?mode=blitz", "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }] }
+  ],
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
