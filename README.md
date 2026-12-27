@@ -274,6 +274,13 @@ browser only — so you can try it immediately.
 - Server-rendered Open Graph cards, room tournaments and multi-admin audit logs.
 - Additional curated packs for cities, sport, professions, colours, music and history.
 
+## Licence
+
+The code is released under the [MIT licence](LICENSE). The licence does **not**
+cover the generated word data in `src/data/dict/`, because the origin and
+licences of its source lists are still being documented. Please don't reuse that
+data on the assumption that it is MIT.
+
 ---
 
 Made with 💚 for Azerbaijani word-game lovers.

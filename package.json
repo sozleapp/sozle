@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "Sözlə — Azerbaijani word-guessing game (Wordle in Azərbaycan dili)",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "dev": "vite",
